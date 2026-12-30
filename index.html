@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>С Новым годом, любимая</title>
+<meta name="claude:search" content="Новогодняя открытка: замёрзшее окно, которое стирают пальцем, за ним зимняя ночь и тропинка к дому. Пять фонарей, ёлка и дом включают семь песен, в конце начинается салют и открывается письмо.">
+<meta name="description" content="Сотри иней и зажги все огни">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d1733">
+<meta property="og:title" content="Это тебе">
+<meta property="og:description" content="Сотри иней и зажги все огни">
+<meta property="og:image" content="https://maksattut.github.io/Zhanym/img/preview.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230d1733'/><circle cx='16' cy='16' r='7' fill='%23ffb054'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-hidden="true"></canvas>
+
+<main id="ui">
+  <header>
+    <h1 id="head"></h1>
+    <p id="sub"></p>
+    <button id="openLetter" hidden>Открыть письмо</button>
+  </header>
+
+  <div id="lamps" aria-label="Фонари"></div>
+
+  <section id="player" aria-label="Плейлист">
+    <ol id="list" hidden></ol>
+    <div id="bar"><i id="fill"></i></div>
+    <div class="row">
+      <button id="listBtn" aria-expanded="false" aria-controls="list">
+        <b id="title"></b><span id="artist"></span>
+      </button>
+      <button id="prev" class="ic" aria-label="Предыдущая песня"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM19 5v14L9 12z"/></svg></button>
+      <button id="play" class="ic" aria-label="Включить"><svg viewBox="0 0 24 24"><path id="playIcon" d="M7 4v16l13-8z"/></svg></button>
+      <button id="next" class="ic" aria-label="Следующая песня"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM5 5v14l10-7z"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<div id="glass" aria-label="Замёрзшее окно">
+  <p id="loading">Окно замерзает…</p>
+  <button id="melt" hidden>Растопить иней</button>
+</div>
+
+<dialog id="letter" aria-label="Письмо">
+  <div id="paper"></div>
+  <button id="closeLetter">Вернуться к огням</button>
+</dialog>
+
+<audio id="audio" preload="none"></audio>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
