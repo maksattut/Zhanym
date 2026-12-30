@@ -19,8 +19,8 @@ window.CARD = {
       line: "А что ты делаешь в новогоднюю ночь?" },
     { file: "music/5.mp3", title: "Wind", artist: "Akeboshi, «Наруто»",
       line: "Первый эндинг «Наруто». Ты его узнаешь с первых нот" },
-    { file: "music/6.mp3", title: "Рингтон Питера Паркера", artist: "«Новый Человек-паук 2»",
-      line: "Если зазвонит телефон, это я" },
+    { file: "music/6-elki.mp3", title: "Время не властно", artist: "Hi-Fi и 3XL PRO, из фильма «Ёлки»",
+      line: "Песня из «Ёлок», чтобы зажечь нашу ёлку" },
     { file: "music/7.mp3", title: "Driving Home for Christmas", artist: "Chris Rea",
       line: "Песня про дорогу домой, к тому, кого любишь" }
   ],
